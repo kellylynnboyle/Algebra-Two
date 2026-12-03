@@ -12,7 +12,12 @@ Source: syllabus PDF provided by the student (Mrs. Samir / Mr. Schacter, Room 41
 6. Trigonometric Function (see [trigonometric-functions.md](trigonometric-functions.md))
 7. Statistical Inferences (tentative) (see [statistical-inferences.md](statistical-inferences.md))
 
-All unit notes are drafted ahead of the class schedule from the syllabus + standard Algebra II
+Unit 1 now has a guide built from the real class packet
+([unit-1-sequences-packet-guide.md](unit-1-sequences-packet-guide.md)), read from the scan
+`scan_20260819030552.pdf` in this repo. That PDF was cut off during upload: packet pages 1–26
+are readable, anything after page 26 is missing — re-upload it to have the rest covered.
+
+All other unit notes are drafted ahead of the class schedule from the syllabus + standard Algebra II
 curriculum, not from Schoology's actual materials for each unit (still inaccessible from this
 environment). Treat them as a study reference to revise against what's actually assigned as
 each unit is reached.

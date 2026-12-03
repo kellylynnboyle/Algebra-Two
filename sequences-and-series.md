@@ -2,12 +2,11 @@
 
 [Take the interactive quiz →](quizzes/sequences-and-series.html)
 
-> Per the course syllabus ([course-info.md](course-info.md)), "Sequence and Functions" is
-> Unit 1 of Algebra II (Mrs. Samir / Mr. Schacter, Period 5). The Schoology materials page
-> itself couldn't be reached from this environment (NMUSD login required, domain blocked
-> by network egress rules), so the syllabus's specific reading/assignment list for this unit
-> isn't reflected here — these notes cover the standard curriculum for the topic. Paste in
-> specifics from Schoology (subtopic order, vocab list, assigned problems) to refine further.
+> **Start with the [Unit 1 Sequences packet study guide](unit-1-sequences-packet-guide.md)** —
+> it follows the actual class packet. The packet covers arithmetic and geometric sequences,
+> recursive and explicit formulas, word problems, and graphs/tables. It does **not** cover
+> series: sections 4–5 below (sigma notation, sums, infinite series) and the bouncing-ball
+> total-distance problem go beyond it and are here as extension / SAT-ACT material.
 
 ## 1. Sequences
 
